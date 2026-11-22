@@ -16,12 +16,24 @@ El objetivo de esta web es ofrecer herramientas e información útil para los mi
 - Al actualizar los datos del gremio, la web se actualiza automáticamente.
 - Los datos del gremio se encuentran en la carpeta `/data/guild/`.
 
-### Información de miembros activos
+### Información de jugadores activos
+
+Listado de los jugadores activos en este momento en el gremio
+
 - Dónde?
-  - `/data/guild/guild-members.csv`
+  - `/data/generated/guild-members-raw-data.json`
+  - `/data/generated/guild-members-processed-data.json`
 - Cuándo actualizarlo?
   - Altas en el gremio
   - Bajas en el gremio
+
+### Datos procesados de los jugadores activos
+
+Datos detallados de los jugadores del gremio, y datos procesados y agregados del gremio.
+
+- Dónde?
+  - `/data/guild/guild-members.csv`
+- Cuándo actualizarlo?
   - Aunque no haya habido cambios de jugadores en el gremio, antes de cada Alzamiento para recalcular los ops completables.
 - Los datos de la web NO se actualizan automáticamente, requiere intervención manual.
   - En el navegador, abre la página web `superofi/swgoh.html`

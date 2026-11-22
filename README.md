@@ -43,8 +43,13 @@ Se actualizan cuando hay cambios importantes en SWGOH.
 Datos dinámicos que reflejan el estado actual y presente del gremio:
 
 - Información de miembros activos (`/data/guild/guild-members.csv`)
-- Puntuación en Raid: Orden66 (`/data/guild/guild-raid-order66-historical.csv`), Naboo (`/data/_archive/guild-raid-naboo-historical.csv`).
-- Objetivos y logros en Alzamiento (`guild-rote-historical.json`)
+- Puntuación en Raid:
+  - Droid Destruction (`/data/guild/guild-raid-dd-historical.csv`)
+  - Orden66 (`/data/_archive/guild-raid-order66-historical.csv`)
+  - Naboo (`/data/_archive/guild-raid-naboo-historical.csv`).
+- Alzamiento
+  - Resultados (`guild-rote-historical.json`)
+  - Pnjs a mejorar para ops (`rote-characters-to-upgrade.json`)
 
 ### Datos generados (`/data/generated/`)
 
@@ -53,7 +58,7 @@ Estos datos se calculan a partir de los datos maestros y los datos del gremio.
 - Guild Members Raw Data (`/data/generated/guild-members-raw-data.json`). Información descargada de swgoh.gg a partir de la lista de miembros activos (`/data/guild/guild-members.csv`).
 - Guild Members Processed Data (`/data/generated/guild-members-processed-data.json`). Datos calculados a partir de los datos descargados de swgoh (`/data/generated/guild-members-raw-data.json`).
 
-#### [Cómo actualizar los datos del gremio]()
+#### [Cómo actualizar los datos generados del gremio](./CONTRIBUTING.md#datos-procesados-de-los-jugadores-activos)
 
 ## 🎓 Holocrones
 
@@ -109,6 +114,7 @@ Utilizamos solo tecnologías web fundamentales, tal como se define en [ADR-0002]
 │   └── ...
 ├── docs/
 │   └── adr/                # Architecture Decision Records
+├── holocrones.html         # Librería de Holocrones
 ├── index.html              # Página principal
 └── README.md               # Este archivo
 ```
