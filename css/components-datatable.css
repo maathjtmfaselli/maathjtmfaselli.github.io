@@ -188,3 +188,34 @@
   transform: translateX(-50%);
   pointer-events: none;
 }
+
+/* =========================================
+   COMPLIANT
+========================================= */
+/* Filas compliant */
+.data-table .compliant-row {
+  background-color: rgba(34, 197, 94, 0.045);
+  border-left: 3px solid #16a34a;
+}
+
+/* Filas non-compliant */
+.data-table .non-compliant-row {
+  background-color: rgba(245, 158, 11, 0.045);
+  border-left: 3px solid #d97706;
+}
+
+data-table .status-true {
+  color: #15803d;
+/*  background-color: rgba(34, 197, 94, 0.12); */
+}
+
+data-table .status-false {
+  color: #b45309;
+/*  background-color: rgba(245, 158, 11, 0.13); */
+}
+
+/* Raid score */
+.raid-rank-cell {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}

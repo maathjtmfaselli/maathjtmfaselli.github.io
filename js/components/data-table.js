@@ -54,9 +54,7 @@ class DataTable extends HTMLElement {
     return `
       <thead>
         <tr>
-          ${this._columns.map(c =>
-            `<th>${c.label}</th>`
-          ).join("")}
+          ${this._columns.map(c =>`<th>${c.label}</th>`).join("")}
         </tr>
       </thead>
     `;
@@ -76,16 +74,10 @@ class DataTable extends HTMLElement {
               ? cell.value.join(", ")
               : cell.value;
 
-            return `
-              <td data-hover="${this.escapeHtml(hover)}">
-                ${this.escapeHtml(cell.display)}
-              </td>
-            `;
+            return `<td data-hover="${this.escapeHtml(hover)}">${this.escapeHtml(cell.display)}</td>`;
           }
 
-          return `
-            <td>${this.escapeHtml(cell ?? "")}</td>
-          `;
+          return `<td>${this.escapeHtml(cell ?? "")}</td>`;
         }).join("")}
       </tr>
     `).join("");
@@ -142,8 +134,8 @@ class DataTable extends HTMLElement {
     }
 
     return this.getFilterValues(filter.field).map(value => ({
-      value,
-      label: value
+      value: String(value),
+      label: String(value)
     }));
   }
   getFilteredRows() {
@@ -156,17 +148,13 @@ class DataTable extends HTMLElement {
 
           const cell = row[field];
 
-          if (
-            cell &&
-            typeof cell === "object" &&
-            "value" in cell
-          ) {
+          if (cell && typeof cell === "object" && "value" in cell) {
             return Array.isArray(cell.value)
-              ? cell.value.includes(value)
-              : cell.value === value;
+              ? cell.value.map(String).includes(value)
+              : String(cell.value) === value;
           }
 
-          return cell === value;
+          return String(cell) === value;
         });
     });
   }
@@ -181,7 +169,7 @@ class DataTable extends HTMLElement {
     return [...new Set(
       this._rows
         .map(row => row[field])
-        .filter(Boolean)
+        .filter(value => value !== null && value !== undefined)
     )].sort();
   }
   attachFilterListeners() {

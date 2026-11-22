@@ -1,6 +1,11 @@
 [
   {
-    "date": "2026-11-01",
+    "date": "2026-11-22",
+    "category": "holocron",
+    "title": "Nuevos holocron: <a href=\"holocrones.html?open=guild/member-compliance\">Nivel de Progreso de Objetivos por Jugador</a>",
+    "description": "Muestra el nivel de progreso de cada jugador con los objetivos del gremio."
+  },{
+  "date": "2026-11-01",
     "category": "holocron",
     "title": "Nuevos holocron: <a href=\"holocrones.html?open=archive/droiddestruction-overview\">Droid Destruction</a>",
     "description": "En progreso, holocron sobre nueva raid."

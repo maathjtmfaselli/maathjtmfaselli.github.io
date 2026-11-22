@@ -2,7 +2,7 @@ import { RegistryDao } from "./dao/registry.dao.js";
 
 const GUILD_RANK_THRESHOLDS = Object.freeze({
   GRAND_MASTER: 7200,
-  KNIGHT: 3000
+  KNIGHT: 1500
 });
 
 export class DroidDestructionService {
