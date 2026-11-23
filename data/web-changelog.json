@@ -1,8 +1,13 @@
 [
   {
+    "date": "2026-11-23",
+    "category": "holocron",
+    "title": "Nuevo holocron: <a href=\"holocrones.html?open=raid-padawan/droiddestruction-300k\">Droid Destruction - 300k</a>",
+    "description": "Muestra equipos que te permiten realizar 300k, para conseguir una puntuación de 1.5M por intento."
+  },{
     "date": "2026-11-22",
     "category": "holocron",
-    "title": "Nuevos holocron: <a href=\"holocrones.html?open=guild/member-compliance\">Nivel de Progreso de Objetivos por Jugador</a>",
+    "title": "Nuevo holocron: <a href=\"holocrones.html?open=guild/member-compliance\">Nivel de Progreso de Objetivos por Jugador</a>",
     "description": "Muestra el nivel de progreso de cada jugador con los objetivos del gremio."
   },{
   "date": "2026-11-01",
