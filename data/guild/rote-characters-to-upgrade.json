@@ -1,11 +1,6 @@
 {
   "topPriorityCharacters": [
     {
-      "name": "Range Trooper",
-      "image": "https://game-assets.swgoh.gg/textures/tex.charui_trooperranger.png",
-      "relic": "Reliquia 8",
-      "assignedTo": ""
-    },{
       "name": "Embo",
       "image": "https://game-assets.swgoh.gg/textures/tex.charui_embo.png",
       "relic": "Reliquia 8",

@@ -7,14 +7,12 @@ const MEMBERS_NEVER_SUCCEEDED_ON_BRACCA = new Set([
      'VIRUS',
      'Dark Iskender',
      'Kaneris',
-     'technochurchill',
      'Chinadapowers',
      'Mariskal101DA',
      'Nakillo',
      'Kairas',
      'Dende',
      'Sirkix',
-     'Rigel Cygnus',
      'PAA1005'
    ]);
 
