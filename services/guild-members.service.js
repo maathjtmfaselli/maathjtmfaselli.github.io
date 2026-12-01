@@ -13,7 +13,8 @@ const MEMBERS_NEVER_SUCCEEDED_ON_BRACCA = new Set([
      'Kairas',
      'Dende',
      'Sirkix',
-     'PAA1005'
+     'Remus-Qui Spiuar',
+     'Zhilwolf'
    ]);
 
 export class GuildMembersService {

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-27T18:39:56.590Z",
-  "totalMembers": 50,
+  "updated": "2026-12-01T07:43:48.636Z",
+  "totalMembers": 49,
   "members": [
     {
       "name": "Maath JTM Faselli",
@@ -303,18 +303,6 @@
       "canDoKessel": false
     },
     {
-      "name": "Nami88",
-      "allyCode": "796419292",
-      "canDoCorellia": false,
-      "canDoBracca": true,
-      "canDoDathomir": false,
-      "canDoKashyyyk": false,
-      "canDoTatooine": true,
-      "canDoReva": true,
-      "canDoHaven": false,
-      "canDoKessel": false
-    },
-    {
       "name": "Mariskal101DA",
       "allyCode": "555458622",
       "canDoCorellia": false,
@@ -579,40 +567,40 @@
       "canDoKessel": false
     },
     {
-      "name": "Rigel Cygnus",
-      "allyCode": "144179642",
-      "canDoCorellia": true,
-      "canDoBracca": true,
-      "canDoDathomir": false,
-      "canDoKashyyyk": false,
-      "canDoTatooine": true,
-      "canDoReva": false,
-      "canDoHaven": false,
-      "canDoKessel": false
-    },
-    {
-      "name": "PAA1005",
-      "allyCode": "161574594",
+      "name": "Remus-Qui Spiuar",
+      "allyCode": "719956417",
       "canDoCorellia": false,
       "canDoBracca": false,
       "canDoDathomir": false,
       "canDoKashyyyk": false,
-      "canDoTatooine": true,
+      "canDoTatooine": false,
       "canDoReva": true,
+      "canDoHaven": false,
+      "canDoKessel": false
+    },
+    {
+      "name": "Zhilwolf",
+      "allyCode": "342144421",
+      "canDoCorellia": false,
+      "canDoBracca": true,
+      "canDoDathomir": false,
+      "canDoKashyyyk": false,
+      "canDoTatooine": false,
+      "canDoReva": false,
       "canDoHaven": false,
       "canDoKessel": false
     }
   ],
   "rote": {
     "specialMissions": {
-      "canDoCorellia": 19,
-      "canDoBracca": 47,
+      "canDoCorellia": 18,
+      "canDoBracca": 46,
       "canDoDathomir": 13,
-      "canDoReva": 31,
+      "canDoReva": 30,
       "canDoMandalor": 0,
       "canDoKashyyyk": 7,
       "canDoZeffo": 0,
-      "canDoTatooine": 45,
+      "canDoTatooine": 42,
       "canDoHaven": 9,
       "canDoKessel": 1
     },
@@ -624,44 +612,44 @@
         "r8plus": 0
       },
       "4-LOM": {
-        "r5plus": 21,
-        "r6plus": 3,
-        "r7plus": 3,
+        "r5plus": 23,
+        "r6plus": 7,
+        "r7plus": 4,
         "r8plus": 0
       },
       "50R-T": {
-        "r5plus": 36,
-        "r6plus": 12,
-        "r7plus": 8,
+        "r5plus": 34,
+        "r6plus": 11,
+        "r7plus": 7,
         "r8plus": 2
       },
       "Aayla Secura": {
-        "r5plus": 33,
-        "r6plus": 20,
-        "r7plus": 14,
+        "r5plus": 32,
+        "r6plus": 18,
+        "r7plus": 12,
         "r8plus": 1
       },
       "Adelphi Ranger": {
-        "r5plus": 2,
+        "r5plus": 3,
         "r6plus": 1,
         "r7plus": 1,
         "r8plus": 0
       },
       "Admiral Ackbar": {
-        "r5plus": 14,
+        "r5plus": 15,
         "r6plus": 11,
         "r7plus": 7,
         "r8plus": 1
       },
       "Admiral Piett": {
-        "r5plus": 50,
-        "r6plus": 46,
-        "r7plus": 46,
-        "r8plus": 46
+        "r5plus": 48,
+        "r6plus": 47,
+        "r7plus": 47,
+        "r8plus": 47
       },
       "Admiral Raddus": {
-        "r5plus": 37,
-        "r6plus": 32,
+        "r5plus": 38,
+        "r6plus": 33,
         "r7plus": 31,
         "r8plus": 30
       },
@@ -672,26 +660,26 @@
         "r8plus": 2
       },
       "Ahsoka Tano": {
-        "r5plus": 28,
-        "r6plus": 28,
+        "r5plus": 30,
+        "r6plus": 30,
         "r7plus": 28,
-        "r8plus": 20
+        "r8plus": 22
       },
       "Ahsoka Tano (Fulcrum)": {
-        "r5plus": 39,
-        "r6plus": 37,
-        "r7plus": 36,
+        "r5plus": 40,
+        "r6plus": 38,
+        "r7plus": 37,
         "r8plus": 36
       },
       "Ahsoka Tano (Snips)": {
-        "r5plus": 46,
-        "r6plus": 39,
-        "r7plus": 39,
-        "r8plus": 37
+        "r5plus": 44,
+        "r6plus": 38,
+        "r7plus": 38,
+        "r8plus": 36
       },
       "Amilyn Holdo": {
-        "r5plus": 38,
-        "r6plus": 6,
+        "r5plus": 36,
+        "r6plus": 5,
         "r7plus": 2,
         "r8plus": 0
       },
@@ -702,28 +690,28 @@
         "r8plus": 0
       },
       "ARC Trooper": {
-        "r5plus": 40,
-        "r6plus": 39,
-        "r7plus": 39,
-        "r8plus": 38
+        "r5plus": 39,
+        "r6plus": 36,
+        "r7plus": 36,
+        "r8plus": 36
       },
       "Asajj Ventress": {
-        "r5plus": 42,
+        "r5plus": 40,
         "r6plus": 7,
         "r7plus": 6,
         "r8plus": 2
       },
       "Asajj Ventress (Dark Disciple)": {
         "r5plus": 19,
-        "r6plus": 18,
+        "r6plus": 17,
         "r7plus": 3,
         "r8plus": 0
       },
       "Aurra Sing": {
-        "r5plus": 45,
+        "r5plus": 46,
         "r6plus": 45,
-        "r7plus": 4,
-        "r8plus": 1
+        "r7plus": 8,
+        "r8plus": 5
       },
       "B-28 Extinction-class Bomber": {
         "r5plus": 0,
@@ -732,27 +720,27 @@
         "r8plus": 0
       },
       "B1 Battle Droid": {
-        "r5plus": 33,
+        "r5plus": 30,
         "r6plus": 7,
         "r7plus": 4,
         "r8plus": 0
       },
       "B2 Super Battle Droid": {
-        "r5plus": 29,
+        "r5plus": 26,
         "r6plus": 8,
         "r7plus": 6,
         "r8plus": 0
       },
       "Barriss Offee": {
-        "r5plus": 46,
+        "r5plus": 43,
         "r6plus": 24,
         "r7plus": 17,
         "r8plus": 1
       },
       "Bastila Shan": {
-        "r5plus": 40,
-        "r6plus": 36,
-        "r7plus": 36,
+        "r5plus": 39,
+        "r6plus": 35,
+        "r7plus": 34,
         "r8plus": 0
       },
       "Bastila Shan (Fallen)": {
@@ -762,45 +750,45 @@
         "r8plus": 0
       },
       "Batcher": {
-        "r5plus": 22,
-        "r6plus": 9,
+        "r5plus": 20,
+        "r6plus": 8,
         "r7plus": 6,
         "r8plus": 1
       },
       "Baylan Skoll": {
         "r5plus": 28,
         "r6plus": 25,
-        "r7plus": 22,
+        "r7plus": 21,
         "r8plus": 3
       },
       "Baze Malbus": {
-        "r5plus": 16,
-        "r6plus": 5,
+        "r5plus": 17,
+        "r6plus": 7,
         "r7plus": 4,
         "r8plus": 1
       },
       "BB-8": {
-        "r5plus": 38,
-        "r6plus": 37,
-        "r7plus": 37,
+        "r5plus": 36,
+        "r6plus": 35,
+        "r7plus": 35,
         "r8plus": 1
       },
       "Ben Solo": {
-        "r5plus": 32,
+        "r5plus": 31,
         "r6plus": 27,
         "r7plus": 23,
         "r8plus": 6
       },
       "Biggs Darklighter": {
-        "r5plus": 10,
+        "r5plus": 11,
         "r6plus": 1,
         "r7plus": 1,
         "r8plus": 0
       },
       "Bistan": {
-        "r5plus": 34,
-        "r6plus": 7,
-        "r7plus": 7,
+        "r5plus": 35,
+        "r6plus": 9,
+        "r7plus": 8,
         "r8plus": 1
       },
       "Bistan's U-wing": {
@@ -810,57 +798,57 @@
         "r8plus": 0
       },
       "Bo-Katan (Mand'alor)": {
-        "r5plus": 46,
-        "r6plus": 45,
-        "r7plus": 45,
+        "r5plus": 43,
+        "r6plus": 42,
+        "r7plus": 42,
         "r8plus": 11
       },
       "Bo-Katan Kryze": {
-        "r5plus": 49,
+        "r5plus": 47,
         "r6plus": 14,
-        "r7plus": 10,
-        "r8plus": 2
+        "r7plus": 11,
+        "r8plus": 3
       },
       "Boba Fett": {
-        "r5plus": 50,
+        "r5plus": 49,
         "r6plus": 49,
         "r7plus": 49,
-        "r8plus": 46
+        "r8plus": 47
       },
       "Boba Fett, Scion of Jango": {
-        "r5plus": 17,
-        "r6plus": 16,
-        "r7plus": 13,
-        "r8plus": 5
+        "r5plus": 19,
+        "r6plus": 18,
+        "r7plus": 14,
+        "r8plus": 6
       },
       "Bodhi Rook": {
         "r5plus": 12,
-        "r6plus": 4,
+        "r6plus": 5,
         "r7plus": 4,
         "r8plus": 0
       },
       "Boss Nass": {
         "r5plus": 37,
-        "r6plus": 17,
+        "r6plus": 18,
         "r7plus": 10,
         "r8plus": 1
       },
       "Bossk": {
-        "r5plus": 48,
-        "r6plus": 32,
-        "r7plus": 31,
-        "r8plus": 25
+        "r5plus": 47,
+        "r6plus": 31,
+        "r7plus": 30,
+        "r8plus": 24
       },
       "Boushh (Leia Organa)": {
-        "r5plus": 46,
-        "r6plus": 24,
-        "r7plus": 18,
-        "r8plus": 3
+        "r5plus": 48,
+        "r6plus": 27,
+        "r7plus": 21,
+        "r8plus": 6
       },
       "Brutus": {
         "r5plus": 34,
         "r6plus": 30,
-        "r7plus": 25,
+        "r7plus": 26,
         "r8plus": 3
       },
       "BT-1": {
@@ -882,27 +870,27 @@
         "r8plus": 1
       },
       "Cad Bane": {
-        "r5plus": 48,
-        "r6plus": 7,
-        "r7plus": 7,
+        "r5plus": 46,
+        "r6plus": 6,
+        "r7plus": 6,
         "r8plus": 0
       },
       "Cal Kestis": {
-        "r5plus": 28,
-        "r6plus": 20,
-        "r7plus": 15,
+        "r5plus": 30,
+        "r6plus": 22,
+        "r7plus": 17,
         "r8plus": 0
       },
       "Canderous Ordo": {
-        "r5plus": 16,
+        "r5plus": 15,
         "r6plus": 5,
         "r7plus": 3,
         "r8plus": 3
       },
       "Captain Carson Teva": {
-        "r5plus": 16,
-        "r6plus": 14,
-        "r7plus": 8,
+        "r5plus": 18,
+        "r6plus": 17,
+        "r7plus": 10,
         "r8plus": 0
       },
       "Captain Drogan": {
@@ -915,24 +903,24 @@
         "r5plus": 43,
         "r6plus": 39,
         "r7plus": 36,
-        "r8plus": 5
+        "r8plus": 4
       },
       "Captain Han Solo": {
         "r5plus": 47,
-        "r6plus": 12,
-        "r7plus": 6,
+        "r6plus": 10,
+        "r7plus": 5,
         "r8plus": 1
       },
       "Captain Ithano": {
-        "r5plus": 28,
+        "r5plus": 29,
         "r6plus": 16,
         "r7plus": 7,
         "r8plus": 1
       },
       "Captain Phasma": {
-        "r5plus": 46,
-        "r6plus": 8,
-        "r7plus": 4,
+        "r5plus": 45,
+        "r6plus": 7,
+        "r7plus": 3,
         "r8plus": 0
       },
       "Captain Rex": {
@@ -942,20 +930,20 @@
         "r8plus": 2
       },
       "Captain Silvo": {
-        "r5plus": 37,
-        "r6plus": 32,
-        "r7plus": 26,
+        "r5plus": 38,
+        "r6plus": 31,
+        "r7plus": 25,
         "r8plus": 2
       },
       "Captain Tarpals": {
-        "r5plus": 36,
+        "r5plus": 37,
         "r6plus": 16,
         "r7plus": 9,
         "r8plus": 2
       },
       "Cara Dune": {
-        "r5plus": 18,
-        "r6plus": 4,
+        "r5plus": 19,
+        "r6plus": 6,
         "r7plus": 4,
         "r8plus": 0
       },
@@ -966,15 +954,15 @@
         "r8plus": 0
       },
       "Cassian Andor": {
-        "r5plus": 35,
-        "r6plus": 31,
+        "r5plus": 36,
+        "r6plus": 32,
         "r7plus": 31,
         "r8plus": 30
       },
       "Cassian Andor (Undercover)": {
-        "r5plus": 4,
-        "r6plus": 4,
-        "r7plus": 2,
+        "r5plus": 9,
+        "r6plus": 9,
+        "r7plus": 5,
         "r8plus": 0
       },
       "Cassian's U-wing": {
@@ -984,33 +972,33 @@
         "r8plus": 0
       },
       "CC-1119 \"Appo\"": {
-        "r5plus": 49,
-        "r6plus": 35,
-        "r7plus": 32,
-        "r8plus": 10
+        "r5plus": 47,
+        "r6plus": 32,
+        "r7plus": 29,
+        "r8plus": 9
       },
       "CC-2224 \"Cody\"": {
-        "r5plus": 47,
+        "r5plus": 45,
         "r6plus": 1,
         "r7plus": 1,
         "r8plus": 0
       },
       "Cere Junda": {
         "r5plus": 49,
-        "r6plus": 47,
-        "r7plus": 47,
+        "r6plus": 46,
+        "r7plus": 46,
         "r8plus": 15
       },
       "Chewbacca": {
         "r5plus": 47,
         "r6plus": 45,
-        "r7plus": 12,
+        "r7plus": 13,
         "r8plus": 3
       },
       "Chief Chirpa": {
-        "r5plus": 5,
-        "r6plus": 4,
-        "r7plus": 4,
+        "r5plus": 6,
+        "r6plus": 5,
+        "r7plus": 5,
         "r8plus": 0
       },
       "Chief Nebit": {
@@ -1020,25 +1008,25 @@
         "r8plus": 1
       },
       "Chirrut Îmwe": {
-        "r5plus": 37,
-        "r6plus": 7,
+        "r5plus": 38,
+        "r6plus": 9,
         "r7plus": 5,
         "r8plus": 0
       },
       "Chopper": {
-        "r5plus": 7,
+        "r5plus": 8,
         "r6plus": 2,
         "r7plus": 1,
         "r8plus": 1
       },
       "Cinta Kaz": {
-        "r5plus": 13,
-        "r6plus": 11,
-        "r7plus": 2,
+        "r5plus": 15,
+        "r6plus": 13,
+        "r7plus": 4,
         "r8plus": 0
       },
       "Clone Sergeant - Phase I": {
-        "r5plus": 47,
+        "r5plus": 45,
         "r6plus": 6,
         "r7plus": 3,
         "r8plus": 0
@@ -1050,10 +1038,10 @@
         "r8plus": 0
       },
       "Clone Wars Chewbacca": {
-        "r5plus": 13,
-        "r6plus": 7,
-        "r7plus": 7,
-        "r8plus": 7
+        "r5plus": 14,
+        "r6plus": 8,
+        "r7plus": 8,
+        "r8plus": 8
       },
       "Cobb Vanth": {
         "r5plus": 7,
@@ -1063,13 +1051,13 @@
       },
       "Colonel Starck": {
         "r5plus": 15,
-        "r6plus": 2,
-        "r7plus": 1,
-        "r8plus": 0
+        "r6plus": 6,
+        "r7plus": 5,
+        "r8plus": 4
       },
       "Colonel Ward": {
         "r5plus": 14,
-        "r6plus": 11,
+        "r6plus": 13,
         "r7plus": 5,
         "r8plus": 0
       },
@@ -1080,64 +1068,64 @@
         "r8plus": 0
       },
       "Commander Ahsoka Tano": {
-        "r5plus": 43,
-        "r6plus": 42,
+        "r5plus": 41,
+        "r6plus": 41,
         "r7plus": 40,
         "r8plus": 37
       },
       "Commander Luke Skywalker": {
-        "r5plus": 49,
-        "r6plus": 47,
-        "r7plus": 47,
+        "r5plus": 48,
+        "r6plus": 46,
+        "r7plus": 46,
         "r8plus": 1
       },
       "Coruscant Underworld Police": {
-        "r5plus": 14,
-        "r6plus": 11,
-        "r7plus": 11,
-        "r8plus": 11
+        "r5plus": 13,
+        "r6plus": 10,
+        "r7plus": 10,
+        "r8plus": 10
       },
       "Count Dooku": {
-        "r5plus": 50,
-        "r6plus": 50,
-        "r7plus": 42,
-        "r8plus": 41
+        "r5plus": 48,
+        "r6plus": 48,
+        "r7plus": 40,
+        "r8plus": 39
       },
       "Crosshair (Scarred)": {
-        "r5plus": 22,
-        "r6plus": 8,
+        "r5plus": 20,
+        "r6plus": 7,
         "r7plus": 6,
         "r8plus": 0
       },
       "CT-21-0408 \"Echo\"": {
-        "r5plus": 40,
-        "r6plus": 39,
-        "r7plus": 39,
+        "r5plus": 39,
+        "r6plus": 36,
+        "r7plus": 36,
         "r8plus": 0
       },
       "CT-5555 \"Fives\"": {
-        "r5plus": 30,
-        "r6plus": 22,
+        "r5plus": 29,
+        "r6plus": 21,
         "r7plus": 17,
         "r8plus": 0
       },
       "CT-7567 \"Rex\"": {
-        "r5plus": 41,
-        "r6plus": 40,
-        "r7plus": 40,
+        "r5plus": 40,
+        "r6plus": 38,
+        "r7plus": 38,
         "r8plus": 0
       },
       "CX-2": {
-        "r5plus": 49,
-        "r6plus": 40,
-        "r7plus": 31,
-        "r8plus": 8
+        "r5plus": 47,
+        "r6plus": 37,
+        "r7plus": 28,
+        "r8plus": 7
       },
       "Dark Trooper": {
         "r5plus": 21,
-        "r6plus": 8,
-        "r7plus": 5,
-        "r8plus": 1
+        "r6plus": 10,
+        "r7plus": 7,
+        "r8plus": 4
       },
       "Dark Trooper Moff Gideon": {
         "r5plus": 16,
@@ -1146,10 +1134,10 @@
         "r8plus": 3
       },
       "Darth Bane": {
-        "r5plus": 38,
-        "r6plus": 34,
-        "r7plus": 31,
-        "r8plus": 10
+        "r5plus": 37,
+        "r6plus": 33,
+        "r7plus": 29,
+        "r8plus": 9
       },
       "Darth Jar Jar": {
         "r5plus": 2,
@@ -1158,76 +1146,76 @@
         "r8plus": 0
       },
       "Darth Malak": {
-        "r5plus": 44,
-        "r6plus": 41,
-        "r7plus": 40,
-        "r8plus": 34
+        "r5plus": 42,
+        "r6plus": 39,
+        "r7plus": 38,
+        "r8plus": 32
       },
       "Darth Malgus": {
-        "r5plus": 32,
-        "r6plus": 19,
-        "r7plus": 19,
+        "r5plus": 31,
+        "r6plus": 20,
+        "r7plus": 20,
         "r8plus": 5
       },
       "Darth Maul": {
-        "r5plus": 38,
-        "r6plus": 35,
-        "r7plus": 34,
+        "r5plus": 36,
+        "r6plus": 34,
+        "r7plus": 33,
         "r8plus": 3
       },
       "Darth Nihilus": {
-        "r5plus": 25,
+        "r5plus": 24,
         "r6plus": 9,
         "r7plus": 5,
         "r8plus": 0
       },
       "Darth Revan": {
-        "r5plus": 42,
-        "r6plus": 41,
-        "r7plus": 38,
-        "r8plus": 31
+        "r5plus": 40,
+        "r6plus": 39,
+        "r7plus": 37,
+        "r8plus": 30
       },
       "Darth Sidious": {
-        "r5plus": 49,
-        "r6plus": 49,
-        "r7plus": 49,
+        "r5plus": 47,
+        "r6plus": 47,
+        "r7plus": 47,
         "r8plus": 2
       },
       "Darth Sion": {
-        "r5plus": 23,
-        "r6plus": 9,
+        "r5plus": 22,
+        "r6plus": 10,
         "r7plus": 4,
         "r8plus": 0
       },
       "Darth Talon": {
-        "r5plus": 48,
-        "r6plus": 10,
+        "r5plus": 47,
+        "r6plus": 11,
         "r7plus": 5,
         "r8plus": 1
       },
       "Darth Traya": {
-        "r5plus": 24,
+        "r5plus": 23,
         "r6plus": 5,
         "r7plus": 4,
         "r8plus": 0
       },
       "Darth Vader": {
-        "r5plus": 50,
-        "r6plus": 50,
-        "r7plus": 50,
+        "r5plus": 48,
+        "r6plus": 48,
+        "r7plus": 48,
         "r8plus": 5
       },
       "Darth Vader (Duel's End)": {
-        "r5plus": 25,
-        "r6plus": 22,
-        "r7plus": 7,
-        "r8plus": 2
+        "r5plus": 28,
+        "r6plus": 25,
+        "r7plus": 10,
+        "r8plus": 3
       },
       "Dash Rendar": {
         "r5plus": 47,
-        "r6plus": 32,
-        "r7plus": 30,
-        "r8plus": 1
+        "r6plus": 33,
+        "r7plus": 32,
+        "r8plus": 5
       },
       "Dathcha": {
         "r5plus": 8,
@@ -1237,33 +1225,33 @@
       },
       "Death Trooper": {
         "r5plus": 20,
-        "r6plus": 9,
-        "r7plus": 6,
-        "r8plus": 0
+        "r6plus": 11,
+        "r7plus": 9,
+        "r8plus": 4
       },
       "Death Trooper (Peridea)": {
-        "r5plus": 45,
-        "r6plus": 38,
-        "r7plus": 37,
-        "r8plus": 5
+        "r5plus": 43,
+        "r6plus": 36,
+        "r7plus": 36,
+        "r8plus": 4
       },
       "Dedra Meero": {
-        "r5plus": 12,
-        "r6plus": 10,
-        "r7plus": 1,
+        "r5plus": 13,
+        "r6plus": 12,
+        "r7plus": 2,
         "r8plus": 0
       },
       "Dengar": {
-        "r5plus": 48,
+        "r5plus": 47,
         "r6plus": 5,
         "r7plus": 5,
         "r8plus": 2
       },
       "Depa Billaba": {
         "r5plus": 45,
-        "r6plus": 28,
-        "r7plus": 21,
-        "r8plus": 7
+        "r6plus": 26,
+        "r7plus": 19,
+        "r8plus": 6
       },
       "Director Krennic": {
         "r5plus": 12,
@@ -1272,20 +1260,20 @@
         "r8plus": 0
       },
       "Disguised Clone Trooper": {
-        "r5plus": 48,
-        "r6plus": 34,
-        "r7plus": 27,
-        "r8plus": 8
+        "r5plus": 46,
+        "r6plus": 31,
+        "r7plus": 25,
+        "r8plus": 7
       },
       "Doctor Aphra": {
         "r5plus": 28,
         "r6plus": 19,
-        "r7plus": 16,
+        "r7plus": 17,
         "r8plus": 4
       },
       "Droideka": {
-        "r5plus": 26,
-        "r6plus": 8,
+        "r5plus": 24,
+        "r6plus": 7,
         "r7plus": 4,
         "r8plus": 0
       },
@@ -1296,8 +1284,8 @@
         "r8plus": 0
       },
       "Echo": {
-        "r5plus": 41,
-        "r6plus": 4,
+        "r5plus": 39,
+        "r6plus": 5,
         "r7plus": 2,
         "r8plus": 1
       },
@@ -1314,21 +1302,21 @@
         "r8plus": 0
       },
       "Eighth Brother": {
-        "r5plus": 47,
-        "r6plus": 27,
+        "r5plus": 46,
+        "r6plus": 28,
         "r7plus": 25,
         "r8plus": 2
       },
       "Embo": {
         "r5plus": 40,
-        "r6plus": 16,
-        "r7plus": 13,
+        "r6plus": 15,
+        "r7plus": 12,
         "r8plus": 0
       },
       "Emperor Palpatine": {
-        "r5plus": 50,
-        "r6plus": 50,
-        "r7plus": 50,
+        "r5plus": 49,
+        "r6plus": 49,
+        "r7plus": 49,
         "r8plus": 2
       },
       "Emperor's Shuttle": {
@@ -1344,9 +1332,9 @@
         "r8plus": 2
       },
       "Ewok Elder": {
-        "r5plus": 9,
-        "r6plus": 5,
-        "r7plus": 5,
+        "r5plus": 10,
+        "r6plus": 6,
+        "r7plus": 6,
         "r8plus": 0
       },
       "Ewok Scout": {
@@ -1363,44 +1351,44 @@
       },
       "Ezra Bridger": {
         "r5plus": 42,
-        "r6plus": 29,
+        "r6plus": 30,
         "r7plus": 2,
         "r8plus": 0
       },
       "Ezra Bridger (Exile)": {
-        "r5plus": 26,
-        "r6plus": 25,
-        "r7plus": 21,
+        "r5plus": 25,
+        "r6plus": 23,
+        "r7plus": 20,
         "r8plus": 7
       },
       "Fennec Shand": {
-        "r5plus": 45,
-        "r6plus": 45,
-        "r7plus": 45,
-        "r8plus": 1
+        "r5plus": 47,
+        "r6plus": 46,
+        "r7plus": 46,
+        "r8plus": 4
       },
       "Fifth Brother": {
-        "r5plus": 47,
-        "r6plus": 29,
+        "r5plus": 46,
+        "r6plus": 30,
         "r7plus": 24,
         "r8plus": 2
       },
       "Finn": {
-        "r5plus": 38,
-        "r6plus": 13,
+        "r5plus": 36,
+        "r6plus": 12,
         "r7plus": 10,
         "r8plus": 1
       },
       "First Order Executioner": {
-        "r5plus": 47,
+        "r5plus": 46,
         "r6plus": 5,
         "r7plus": 0,
         "r8plus": 0
       },
       "First Order Officer": {
-        "r5plus": 47,
-        "r6plus": 8,
-        "r7plus": 1,
+        "r5plus": 46,
+        "r6plus": 7,
+        "r7plus": 0,
         "r8plus": 0
       },
       "First Order SF TIE Fighter": {
@@ -1410,37 +1398,37 @@
         "r8plus": 0
       },
       "First Order SF TIE Pilot": {
-        "r5plus": 26,
+        "r5plus": 24,
         "r6plus": 5,
         "r7plus": 1,
         "r8plus": 0
       },
       "First Order Stormtrooper": {
-        "r5plus": 46,
-        "r6plus": 10,
-        "r7plus": 6,
+        "r5plus": 45,
+        "r6plus": 9,
+        "r7plus": 5,
         "r8plus": 0
       },
       "First Order TIE Pilot": {
-        "r5plus": 24,
-        "r6plus": 5,
-        "r7plus": 2,
+        "r5plus": 22,
+        "r6plus": 4,
+        "r7plus": 1,
         "r8plus": 0
       },
       "Gamorrean Guard": {
-        "r5plus": 21,
-        "r6plus": 3,
-        "r7plus": 1,
-        "r8plus": 1
+        "r5plus": 23,
+        "r6plus": 6,
+        "r7plus": 5,
+        "r8plus": 5
       },
       "Gar Saxon": {
-        "r5plus": 14,
+        "r5plus": 12,
         "r6plus": 5,
         "r7plus": 4,
         "r8plus": 3
       },
       "Garazeb \"Zeb\" Orrelios": {
-        "r5plus": 11,
+        "r5plus": 12,
         "r6plus": 1,
         "r7plus": 1,
         "r8plus": 0
@@ -1452,40 +1440,40 @@
         "r8plus": 0
       },
       "General Grievous": {
-        "r5plus": 49,
-        "r6plus": 49,
-        "r7plus": 49,
+        "r5plus": 47,
+        "r6plus": 47,
+        "r7plus": 47,
         "r8plus": 0
       },
       "General Hux": {
-        "r5plus": 46,
-        "r6plus": 18,
-        "r7plus": 9,
+        "r5plus": 45,
+        "r6plus": 17,
+        "r7plus": 8,
         "r8plus": 1
       },
       "General Kenobi": {
-        "r5plus": 49,
-        "r6plus": 49,
-        "r7plus": 49,
-        "r8plus": 48
+        "r5plus": 47,
+        "r6plus": 47,
+        "r7plus": 46,
+        "r8plus": 45
       },
       "General Skywalker": {
-        "r5plus": 49,
-        "r6plus": 48,
-        "r7plus": 47,
-        "r8plus": 46
+        "r5plus": 46,
+        "r6plus": 45,
+        "r7plus": 44,
+        "r8plus": 43
       },
       "General Syndulla": {
-        "r5plus": 41,
+        "r5plus": 39,
         "r6plus": 21,
         "r7plus": 16,
         "r8plus": 2
       },
       "General Veers": {
-        "r5plus": 15,
-        "r6plus": 2,
-        "r7plus": 1,
-        "r8plus": 1
+        "r5plus": 16,
+        "r6plus": 6,
+        "r7plus": 5,
+        "r8plus": 5
       },
       "Geonosian Brood Alpha": {
         "r5plus": 23,
@@ -1501,61 +1489,61 @@
       },
       "Geonosian Spy": {
         "r5plus": 20,
-        "r6plus": 7,
-        "r7plus": 4,
+        "r6plus": 6,
+        "r7plus": 3,
         "r8plus": 0
       },
       "Grand Admiral Thrawn": {
-        "r5plus": 50,
-        "r6plus": 50,
+        "r5plus": 49,
+        "r6plus": 49,
         "r7plus": 41,
         "r8plus": 0
       },
       "Grand Inquisitor": {
-        "r5plus": 43,
-        "r6plus": 34,
-        "r7plus": 31,
+        "r5plus": 41,
+        "r6plus": 33,
+        "r7plus": 30,
         "r8plus": 4
       },
       "Grand Master Yoda": {
-        "r5plus": 48,
-        "r6plus": 48,
-        "r7plus": 48,
-        "r8plus": 48
+        "r5plus": 45,
+        "r6plus": 45,
+        "r7plus": 45,
+        "r8plus": 45
       },
       "Grand Moff Tarkin": {
-        "r5plus": 49,
-        "r6plus": 48,
-        "r7plus": 48,
-        "r8plus": 19
+        "r5plus": 46,
+        "r6plus": 45,
+        "r7plus": 45,
+        "r8plus": 18
       },
       "Great Mothers": {
-        "r5plus": 45,
+        "r5plus": 44,
         "r6plus": 43,
         "r7plus": 41,
         "r8plus": 7
       },
       "Greedo": {
-        "r5plus": 45,
+        "r5plus": 46,
         "r6plus": 45,
-        "r7plus": 2,
-        "r8plus": 1
+        "r7plus": 6,
+        "r8plus": 5
       },
       "Greef Karga": {
         "r5plus": 28,
-        "r6plus": 14,
-        "r7plus": 13,
+        "r6plus": 15,
+        "r7plus": 14,
         "r8plus": 0
       },
       "Grogu & Anzellans": {
-        "r5plus": 15,
-        "r6plus": 10,
-        "r7plus": 5,
+        "r5plus": 18,
+        "r6plus": 13,
+        "r7plus": 7,
         "r8plus": 1
       },
       "Gungan Boomadier": {
         "r5plus": 37,
-        "r6plus": 14,
+        "r6plus": 15,
         "r7plus": 8,
         "r8plus": 2
       },
@@ -1568,32 +1556,32 @@
       "Han Solo": {
         "r5plus": 48,
         "r6plus": 48,
-        "r7plus": 45,
-        "r8plus": 45
+        "r7plus": 46,
+        "r8plus": 46
       },
       "Hera Syndulla": {
-        "r5plus": 34,
-        "r6plus": 7,
-        "r7plus": 5,
+        "r5plus": 35,
+        "r6plus": 8,
+        "r7plus": 6,
         "r8plus": 1
       },
       "Hermit Yoda": {
-        "r5plus": 46,
-        "r6plus": 15,
-        "r7plus": 11,
-        "r8plus": 5
+        "r5plus": 44,
+        "r6plus": 14,
+        "r7plus": 10,
+        "r8plus": 4
       },
       "HK-47": {
         "r5plus": 37,
-        "r6plus": 36,
-        "r7plus": 34,
+        "r6plus": 34,
+        "r7plus": 32,
         "r8plus": 0
       },
       "Hondo Ohnaka": {
-        "r5plus": 45,
+        "r5plus": 44,
         "r6plus": 37,
         "r7plus": 35,
-        "r8plus": 29
+        "r8plus": 30
       },
       "Hoth Rebel Scout": {
         "r5plus": 8,
@@ -1608,19 +1596,19 @@
         "r8plus": 1
       },
       "Hunter": {
-        "r5plus": 43,
-        "r6plus": 2,
+        "r5plus": 41,
+        "r6plus": 3,
         "r7plus": 1,
         "r8plus": 0
       },
       "Hunter (Mercenary)": {
-        "r5plus": 21,
-        "r6plus": 9,
+        "r5plus": 19,
+        "r6plus": 8,
         "r7plus": 7,
         "r8plus": 0
       },
       "Huyang": {
-        "r5plus": 35,
+        "r5plus": 34,
         "r6plus": 33,
         "r7plus": 33,
         "r8plus": 1
@@ -1632,15 +1620,15 @@
         "r8plus": 0
       },
       "Iden Versio": {
-        "r5plus": 21,
-        "r6plus": 6,
-        "r7plus": 1,
-        "r8plus": 0
+        "r5plus": 20,
+        "r6plus": 10,
+        "r7plus": 5,
+        "r8plus": 4
       },
       "IG-100 MagnaGuard": {
-        "r5plus": 48,
-        "r6plus": 7,
-        "r7plus": 7,
+        "r5plus": 46,
+        "r6plus": 6,
+        "r7plus": 6,
         "r8plus": 0
       },
       "IG-11": {
@@ -1650,10 +1638,16 @@
         "r8plus": 4
       },
       "IG-12 & Grogu": {
-        "r5plus": 49,
-        "r6plus": 49,
-        "r7plus": 48,
-        "r8plus": 12
+        "r5plus": 47,
+        "r6plus": 47,
+        "r7plus": 46,
+        "r8plus": 13
+      },
+      "IG-2000": {
+        "r5plus": 0,
+        "r6plus": 0,
+        "r7plus": 0,
+        "r8plus": 0
       },
       "IG-86 Sentinel Droid": {
         "r5plus": 4,
@@ -1662,64 +1656,64 @@
         "r8plus": 0
       },
       "IG-88": {
-        "r5plus": 48,
+        "r5plus": 47,
         "r6plus": 5,
         "r7plus": 3,
         "r8plus": 1
       },
       "IG-90": {
-        "r5plus": 18,
+        "r5plus": 20,
         "r6plus": 18,
         "r7plus": 4,
         "r8plus": 0
       },
       "Ima-Gun Di": {
-        "r5plus": 13,
+        "r5plus": 12,
         "r6plus": 3,
         "r7plus": 0,
         "r8plus": 0
       },
       "Imperial Probe Droid": {
-        "r5plus": 10,
-        "r6plus": 5,
+        "r5plus": 11,
+        "r6plus": 6,
         "r7plus": 3,
         "r8plus": 0
       },
       "Imperial Super Commando": {
-        "r5plus": 14,
+        "r5plus": 12,
         "r6plus": 4,
         "r7plus": 3,
         "r8plus": 3
       },
       "Inquisitor Barriss": {
-        "r5plus": 19,
+        "r5plus": 18,
         "r6plus": 18,
         "r7plus": 6,
         "r8plus": 0
       },
       "Jabba the Hutt": {
         "r5plus": 43,
-        "r6plus": 43,
-        "r7plus": 43,
-        "r8plus": 22
+        "r6plus": 42,
+        "r7plus": 42,
+        "r8plus": 24
       },
       "Jango Fett": {
-        "r5plus": 47,
-        "r6plus": 47,
-        "r7plus": 47,
+        "r5plus": 45,
+        "r6plus": 44,
+        "r7plus": 44,
         "r8plus": 3
       },
       "Jar Jar Binks": {
-        "r5plus": 31,
+        "r5plus": 30,
         "r6plus": 19,
         "r7plus": 11,
         "r8plus": 1
       },
       "Jawa": {
-        "r5plus": 9,
-        "r6plus": 6,
-        "r7plus": 3,
-        "r8plus": 0
+        "r5plus": 12,
+        "r6plus": 9,
+        "r7plus": 6,
+        "r8plus": 4
       },
       "Jawa Engineer": {
         "r5plus": 10,
@@ -1740,8 +1734,8 @@
         "r8plus": 0
       },
       "Jedi Consular": {
-        "r5plus": 13,
-        "r6plus": 6,
+        "r5plus": 14,
+        "r6plus": 7,
         "r7plus": 2,
         "r8plus": 0
       },
@@ -1752,16 +1746,16 @@
         "r8plus": 0
       },
       "Jedi Knight Anakin": {
-        "r5plus": 49,
-        "r6plus": 49,
-        "r7plus": 49,
-        "r8plus": 1
-      },
-      "Jedi Knight Cal Kestis": {
         "r5plus": 47,
         "r6plus": 47,
         "r7plus": 47,
-        "r8plus": 24
+        "r8plus": 1
+      },
+      "Jedi Knight Cal Kestis": {
+        "r5plus": 45,
+        "r6plus": 45,
+        "r7plus": 45,
+        "r8plus": 23
       },
       "Jedi Knight Guardian": {
         "r5plus": 9,
@@ -1770,135 +1764,135 @@
         "r8plus": 0
       },
       "Jedi Knight Luke Skywalker": {
-        "r5plus": 48,
-        "r6plus": 48,
-        "r7plus": 48,
+        "r5plus": 47,
+        "r6plus": 47,
+        "r7plus": 47,
         "r8plus": 15
       },
       "Jedi Knight Revan": {
-        "r5plus": 39,
-        "r6plus": 29,
-        "r7plus": 19,
-        "r8plus": 3
+        "r5plus": 38,
+        "r6plus": 28,
+        "r7plus": 18,
+        "r8plus": 2
       },
       "Jedi Master Kenobi": {
-        "r5plus": 47,
-        "r6plus": 46,
-        "r7plus": 46,
+        "r5plus": 44,
+        "r6plus": 43,
+        "r7plus": 43,
         "r8plus": 25
       },
       "Jedi Master Luke Skywalker": {
-        "r5plus": 44,
-        "r6plus": 44,
-        "r7plus": 44,
-        "r8plus": 24
+        "r5plus": 42,
+        "r6plus": 42,
+        "r7plus": 42,
+        "r8plus": 22
       },
       "Jedi Master Mace Windu": {
-        "r5plus": 40,
-        "r6plus": 33,
-        "r7plus": 28,
-        "r8plus": 9
+        "r5plus": 38,
+        "r6plus": 32,
+        "r7plus": 27,
+        "r8plus": 8
       },
       "Jocasta Nu": {
-        "r5plus": 36,
-        "r6plus": 32,
+        "r5plus": 35,
+        "r6plus": 31,
         "r7plus": 27,
         "r8plus": 6
       },
       "Jolee Bindo": {
-        "r5plus": 24,
+        "r5plus": 25,
         "r6plus": 12,
         "r7plus": 9,
         "r8plus": 1
       },
       "Juhani": {
-        "r5plus": 14,
-        "r6plus": 7,
+        "r5plus": 15,
+        "r6plus": 8,
         "r7plus": 3,
         "r8plus": 0
       },
       "Jyn Erso": {
-        "r5plus": 39,
-        "r6plus": 13,
-        "r7plus": 8,
+        "r5plus": 40,
+        "r6plus": 15,
+        "r7plus": 9,
         "r8plus": 0
       },
       "K-2SO": {
-        "r5plus": 20,
-        "r6plus": 7,
+        "r5plus": 21,
+        "r6plus": 9,
         "r7plus": 5,
         "r8plus": 0
       },
       "Kanan Jarrus": {
-        "r5plus": 11,
-        "r6plus": 4,
+        "r5plus": 12,
+        "r6plus": 5,
         "r7plus": 1,
         "r8plus": 1
       },
       "Kelleran Beq": {
-        "r5plus": 49,
-        "r6plus": 49,
-        "r7plus": 48,
+        "r5plus": 48,
+        "r6plus": 47,
+        "r7plus": 46,
         "r8plus": 22
       },
       "Ki-Adi-Mundi": {
-        "r5plus": 22,
+        "r5plus": 20,
         "r6plus": 7,
         "r7plus": 7,
         "r8plus": 4
       },
       "Kit Fisto": {
-        "r5plus": 31,
+        "r5plus": 30,
         "r6plus": 12,
         "r7plus": 7,
         "r8plus": 0
       },
       "Kix": {
         "r5plus": 36,
-        "r6plus": 34,
+        "r6plus": 33,
         "r7plus": 7,
         "r8plus": 0
       },
       "Kleya Marki": {
-        "r5plus": 11,
-        "r6plus": 10,
-        "r7plus": 1,
+        "r5plus": 14,
+        "r6plus": 11,
+        "r7plus": 3,
         "r8plus": 0
       },
       "Krrsantan": {
-        "r5plus": 45,
-        "r6plus": 24,
-        "r7plus": 15,
-        "r8plus": 3
+        "r5plus": 47,
+        "r6plus": 27,
+        "r7plus": 18,
+        "r8plus": 6
       },
       "Kuiil": {
         "r5plus": 15,
-        "r6plus": 4,
+        "r6plus": 5,
         "r7plus": 2,
         "r8plus": 0
       },
       "KX Security Droid": {
         "r5plus": 17,
-        "r6plus": 13,
-        "r7plus": 2,
-        "r8plus": 0
+        "r6plus": 14,
+        "r7plus": 5,
+        "r8plus": 1
       },
       "Kyle Katarn": {
         "r5plus": 48,
-        "r6plus": 8,
-        "r7plus": 4,
-        "r8plus": 0
+        "r6plus": 10,
+        "r7plus": 5,
+        "r8plus": 1
       },
       "Kylo Ren": {
-        "r5plus": 47,
-        "r6plus": 46,
-        "r7plus": 46,
+        "r5plus": 46,
+        "r6plus": 45,
+        "r7plus": 45,
         "r8plus": 1
       },
       "Kylo Ren (Unmasked)": {
-        "r5plus": 47,
-        "r6plus": 46,
-        "r7plus": 46,
+        "r5plus": 46,
+        "r6plus": 45,
+        "r7plus": 45,
         "r8plus": 1
       },
       "Kylo Ren's Command Shuttle": {
@@ -1908,7 +1902,7 @@
         "r8plus": 0
       },
       "L3-37": {
-        "r5plus": 17,
+        "r5plus": 16,
         "r6plus": 9,
         "r7plus": 5,
         "r8plus": 1
@@ -1934,7 +1928,7 @@
       "Leia Organa": {
         "r5plus": 41,
         "r6plus": 41,
-        "r7plus": 39,
+        "r7plus": 40,
         "r8plus": 25
       },
       "Leviathan": {
@@ -1944,57 +1938,57 @@
         "r8plus": 0
       },
       "Lobot": {
-        "r5plus": 17,
+        "r5plus": 18,
         "r6plus": 8,
         "r7plus": 6,
         "r8plus": 0
       },
       "Logray": {
-        "r5plus": 8,
-        "r6plus": 7,
-        "r7plus": 7,
+        "r5plus": 9,
+        "r6plus": 8,
+        "r7plus": 8,
         "r8plus": 1
       },
       "Lord Vader": {
-        "r5plus": 38,
-        "r6plus": 38,
-        "r7plus": 38,
-        "r8plus": 22
+        "r5plus": 35,
+        "r6plus": 35,
+        "r7plus": 35,
+        "r8plus": 21
       },
       "Luke Skywalker (Farmboy)": {
-        "r5plus": 5,
-        "r6plus": 2,
+        "r5plus": 6,
+        "r6plus": 3,
         "r7plus": 2,
         "r8plus": 1
       },
       "Luminara Unduli": {
-        "r5plus": 29,
+        "r5plus": 28,
         "r6plus": 9,
         "r7plus": 6,
         "r8plus": 0
       },
       "Luthen Rael": {
-        "r5plus": 12,
-        "r6plus": 7,
-        "r7plus": 5,
+        "r5plus": 13,
+        "r6plus": 8,
+        "r7plus": 6,
         "r8plus": 0
       },
       "Mace Windu": {
-        "r5plus": 28,
+        "r5plus": 26,
         "r6plus": 11,
         "r7plus": 7,
         "r8plus": 0
       },
       "Magmatrooper": {
-        "r5plus": 15,
-        "r6plus": 4,
-        "r7plus": 1,
-        "r8plus": 0
+        "r5plus": 14,
+        "r6plus": 7,
+        "r7plus": 5,
+        "r8plus": 4
       },
       "Major Partagaz": {
-        "r5plus": 13,
-        "r6plus": 10,
-        "r7plus": 1,
+        "r5plus": 14,
+        "r6plus": 11,
+        "r7plus": 2,
         "r8plus": 0
       },
       "Malevolence": {
@@ -2005,13 +1999,13 @@
       },
       "Mara Jade Skywalker": {
         "r5plus": 5,
-        "r6plus": 2,
-        "r7plus": 2,
+        "r6plus": 4,
+        "r7plus": 3,
         "r8plus": 0
       },
       "Mara Jade, The Emperor's Hand": {
-        "r5plus": 48,
-        "r6plus": 12,
+        "r5plus": 47,
+        "r6plus": 11,
         "r7plus": 7,
         "r8plus": 1
       },
@@ -2030,26 +2024,26 @@
       "Marrok": {
         "r5plus": 43,
         "r6plus": 41,
-        "r7plus": 39,
+        "r7plus": 38,
         "r8plus": 0
       },
       "Master Qui-Gon": {
-        "r5plus": 39,
-        "r6plus": 26,
-        "r7plus": 20,
+        "r5plus": 37,
+        "r6plus": 24,
+        "r7plus": 19,
         "r8plus": 8
       },
       "Maul": {
-        "r5plus": 28,
-        "r6plus": 19,
-        "r7plus": 19,
+        "r5plus": 27,
+        "r6plus": 21,
+        "r7plus": 21,
         "r8plus": 4
       },
       "Maul (Hate-Fueled)": {
-        "r5plus": 8,
-        "r6plus": 7,
-        "r7plus": 4,
-        "r8plus": 2
+        "r5plus": 13,
+        "r6plus": 11,
+        "r7plus": 6,
+        "r8plus": 3
       },
       "Maz Kanata": {
         "r5plus": 16,
@@ -2058,13 +2052,13 @@
         "r8plus": 1
       },
       "Mercenary Guard Droid (B1)": {
-        "r5plus": 3,
+        "r5plus": 5,
         "r6plus": 1,
         "r7plus": 1,
         "r8plus": 0
       },
       "Merrin": {
-        "r5plus": 25,
+        "r5plus": 24,
         "r6plus": 14,
         "r7plus": 13,
         "r8plus": 1
@@ -2082,33 +2076,33 @@
         "r8plus": 0
       },
       "Mob Enforcer": {
-        "r5plus": 21,
-        "r6plus": 2,
-        "r7plus": 1,
-        "r8plus": 0
+        "r5plus": 24,
+        "r6plus": 6,
+        "r7plus": 5,
+        "r8plus": 4
       },
       "Moff Gideon": {
         "r5plus": 23,
-        "r6plus": 9,
-        "r7plus": 7,
-        "r8plus": 0
+        "r6plus": 11,
+        "r7plus": 9,
+        "r8plus": 4
       },
       "Mon Mothma": {
         "r5plus": 45,
-        "r6plus": 9,
-        "r7plus": 7,
+        "r6plus": 10,
+        "r7plus": 9,
         "r8plus": 0
       },
       "Morgan Elsbeth": {
-        "r5plus": 45,
+        "r5plus": 44,
         "r6plus": 43,
         "r7plus": 41,
         "r8plus": 8
       },
       "Mother Talzin": {
-        "r5plus": 16,
-        "r6plus": 5,
-        "r7plus": 4,
+        "r5plus": 17,
+        "r6plus": 6,
+        "r7plus": 5,
         "r8plus": 0
       },
       "Negotiator": {
@@ -2118,10 +2112,10 @@
         "r8plus": 0
       },
       "Night Trooper": {
-        "r5plus": 45,
-        "r6plus": 40,
-        "r7plus": 39,
-        "r8plus": 10
+        "r5plus": 44,
+        "r6plus": 38,
+        "r7plus": 37,
+        "r8plus": 9
       },
       "Nightsister Acolyte": {
         "r5plus": 6,
@@ -2136,7 +2130,7 @@
         "r8plus": 1
       },
       "Nightsister Spirit": {
-        "r5plus": 17,
+        "r5plus": 16,
         "r6plus": 8,
         "r7plus": 5,
         "r8plus": 1
@@ -2148,38 +2142,38 @@
         "r8plus": 0
       },
       "Ninth Sister": {
-        "r5plus": 47,
+        "r5plus": 46,
         "r6plus": 29,
         "r7plus": 25,
         "r8plus": 2
       },
       "Nute Gunray": {
-        "r5plus": 40,
-        "r6plus": 40,
-        "r7plus": 40,
+        "r5plus": 37,
+        "r6plus": 37,
+        "r7plus": 37,
         "r8plus": 2
       },
       "Obi-Wan Kenobi (Old Ben)": {
-        "r5plus": 44,
+        "r5plus": 43,
         "r6plus": 9,
         "r7plus": 6,
         "r8plus": 1
       },
       "Old Daka": {
-        "r5plus": 19,
+        "r5plus": 20,
         "r6plus": 7,
         "r7plus": 5,
         "r8plus": 0
       },
       "Omega": {
-        "r5plus": 20,
+        "r5plus": 18,
         "r6plus": 3,
         "r7plus": 0,
         "r8plus": 0
       },
       "Omega (Fugitive)": {
-        "r5plus": 22,
-        "r6plus": 11,
+        "r5plus": 20,
+        "r6plus": 10,
         "r7plus": 8,
         "r8plus": 0
       },
@@ -2190,52 +2184,52 @@
         "r8plus": 0
       },
       "Padawan Obi-Wan": {
-        "r5plus": 42,
-        "r6plus": 29,
-        "r7plus": 23,
+        "r5plus": 40,
+        "r6plus": 27,
+        "r7plus": 22,
         "r8plus": 9
       },
       "Padawan Sabine Wren": {
-        "r5plus": 36,
-        "r6plus": 33,
-        "r7plus": 31,
+        "r5plus": 35,
+        "r6plus": 34,
+        "r7plus": 33,
         "r8plus": 3
       },
       "Padmé Amidala": {
-        "r5plus": 47,
-        "r6plus": 45,
-        "r7plus": 43,
-        "r8plus": 40
+        "r5plus": 44,
+        "r6plus": 42,
+        "r7plus": 41,
+        "r8plus": 37
       },
       "Pao": {
-        "r5plus": 17,
-        "r6plus": 4,
+        "r5plus": 19,
+        "r6plus": 6,
         "r7plus": 3,
         "r8plus": 0
       },
       "Paploo": {
         "r5plus": 7,
-        "r6plus": 4,
-        "r7plus": 4,
+        "r6plus": 5,
+        "r7plus": 5,
         "r8plus": 0
       },
       "Paz Vizsla": {
-        "r5plus": 49,
-        "r6plus": 49,
-        "r7plus": 48,
-        "r8plus": 9
+        "r5plus": 47,
+        "r6plus": 47,
+        "r7plus": 46,
+        "r8plus": 10
       },
       "Pirate King Hondo Ohnaka": {
-        "r5plus": 21,
-        "r6plus": 21,
-        "r7plus": 20,
-        "r8plus": 15
+        "r5plus": 24,
+        "r6plus": 24,
+        "r7plus": 24,
+        "r8plus": 19
       },
       "Plo Koon": {
-        "r5plus": 46,
-        "r6plus": 43,
-        "r7plus": 42,
-        "r8plus": 38
+        "r5plus": 44,
+        "r6plus": 41,
+        "r7plus": 40,
+        "r8plus": 36
       },
       "Plo Koon's Jedi Starfighter": {
         "r5plus": 0,
@@ -2244,8 +2238,8 @@
         "r8plus": 0
       },
       "Poe Dameron": {
-        "r5plus": 39,
-        "r6plus": 7,
+        "r5plus": 37,
+        "r6plus": 6,
         "r7plus": 5,
         "r8plus": 0
       },
@@ -2286,25 +2280,25 @@
         "r8plus": 0
       },
       "Qi'ra": {
-        "r5plus": 24,
+        "r5plus": 22,
         "r6plus": 8,
         "r7plus": 5,
         "r8plus": 1
       },
       "Queen Amidala": {
-        "r5plus": 33,
+        "r5plus": 31,
         "r6plus": 22,
-        "r7plus": 20,
+        "r7plus": 19,
         "r8plus": 9
       },
       "Qui-Gon Jinn": {
-        "r5plus": 32,
-        "r6plus": 11,
-        "r7plus": 10,
+        "r5plus": 30,
+        "r6plus": 10,
+        "r7plus": 9,
         "r8plus": 1
       },
       "Quiggold": {
-        "r5plus": 39,
+        "r5plus": 38,
         "r6plus": 12,
         "r7plus": 5,
         "r8plus": 1
@@ -2312,20 +2306,26 @@
       "R2-D2": {
         "r5plus": 48,
         "r6plus": 48,
-        "r7plus": 47,
-        "r8plus": 45
+        "r7plus": 48,
+        "r8plus": 46
       },
       "R5-D4": {
-        "r5plus": 14,
-        "r6plus": 12,
-        "r7plus": 5,
+        "r5plus": 15,
+        "r6plus": 13,
+        "r7plus": 6,
         "r8plus": 5
       },
-      "Range Trooper": {
-        "r5plus": 18,
-        "r6plus": 7,
-        "r7plus": 4,
+      "Raddus": {
+        "r5plus": 0,
+        "r6plus": 0,
+        "r7plus": 0,
         "r8plus": 0
+      },
+      "Range Trooper": {
+        "r5plus": 19,
+        "r6plus": 9,
+        "r7plus": 7,
+        "r8plus": 4
       },
       "Raven's Claw": {
         "r5plus": 0,
@@ -2334,10 +2334,10 @@
         "r8plus": 0
       },
       "RC-1262 \"Scorch\"": {
-        "r5plus": 49,
-        "r6plus": 41,
-        "r7plus": 36,
-        "r8plus": 19
+        "r5plus": 47,
+        "r6plus": 39,
+        "r7plus": 34,
+        "r8plus": 18
       },
       "Rebel B-wing": {
         "r5plus": 0,
@@ -2347,8 +2347,8 @@
       },
       "Rebel Officer Leia Organa": {
         "r5plus": 48,
-        "r6plus": 15,
-        "r7plus": 11,
+        "r6plus": 14,
+        "r7plus": 10,
         "r8plus": 2
       },
       "Rebel Y-wing": {
@@ -2358,26 +2358,26 @@
         "r8plus": 0
       },
       "Resistance Hero Finn": {
-        "r5plus": 38,
-        "r6plus": 13,
+        "r5plus": 36,
+        "r6plus": 12,
         "r7plus": 9,
         "r8plus": 0
       },
       "Resistance Hero Poe": {
-        "r5plus": 38,
-        "r6plus": 12,
+        "r5plus": 36,
+        "r6plus": 11,
         "r7plus": 6,
         "r8plus": 0
       },
       "Resistance Pilot": {
-        "r5plus": 17,
-        "r6plus": 6,
+        "r5plus": 15,
+        "r6plus": 5,
         "r7plus": 4,
         "r8plus": 0
       },
       "Resistance Trooper": {
-        "r5plus": 38,
-        "r6plus": 4,
+        "r5plus": 36,
+        "r6plus": 3,
         "r7plus": 2,
         "r8plus": 0
       },
@@ -2394,27 +2394,27 @@
         "r8plus": 0
       },
       "Rey": {
-        "r5plus": 35,
+        "r5plus": 34,
         "r6plus": 34,
         "r7plus": 34,
-        "r8plus": 21
+        "r8plus": 20
       },
       "Rey (Dark Side Vision)": {
         "r5plus": 35,
         "r6plus": 29,
         "r7plus": 26,
-        "r8plus": 3
+        "r8plus": 4
       },
       "Rey (Jedi Training)": {
-        "r5plus": 45,
-        "r6plus": 45,
-        "r7plus": 45,
+        "r5plus": 44,
+        "r6plus": 44,
+        "r7plus": 44,
         "r8plus": 2
       },
       "Rey (Scavenger)": {
-        "r5plus": 45,
-        "r6plus": 41,
-        "r7plus": 40,
+        "r5plus": 43,
+        "r6plus": 39,
+        "r7plus": 38,
         "r8plus": 24
       },
       "Rey's Millennium Falcon": {
@@ -2430,26 +2430,26 @@
         "r8plus": 0
       },
       "Rose Tico": {
-        "r5plus": 37,
-        "r6plus": 4,
+        "r5plus": 35,
+        "r6plus": 3,
         "r7plus": 3,
         "r8plus": 0
       },
       "Rotta the Hutt": {
-        "r5plus": 6,
-        "r6plus": 6,
-        "r7plus": 4,
+        "r5plus": 7,
+        "r6plus": 7,
+        "r7plus": 5,
         "r8plus": 2
       },
       "Royal Guard": {
-        "r5plus": 24,
-        "r6plus": 7,
-        "r7plus": 5,
+        "r5plus": 23,
+        "r6plus": 8,
+        "r7plus": 6,
         "r8plus": 1
       },
       "Sabine Wren": {
         "r5plus": 9,
-        "r6plus": 2,
+        "r6plus": 1,
         "r7plus": 1,
         "r8plus": 1
       },
@@ -2460,64 +2460,70 @@
         "r8plus": 1
       },
       "Satele Shan": {
-        "r5plus": 12,
+        "r5plus": 13,
         "r6plus": 11,
         "r7plus": 10,
         "r8plus": 5
       },
       "Savage Opress": {
         "r5plus": 21,
-        "r6plus": 10,
-        "r7plus": 5,
+        "r6plus": 11,
+        "r7plus": 6,
         "r8plus": 1
       },
       "Saw Gerrera": {
-        "r5plus": 19,
-        "r6plus": 9,
+        "r5plus": 20,
+        "r6plus": 10,
         "r7plus": 7,
         "r8plus": 0
       },
       "Scarif Rebel Pathfinder": {
-        "r5plus": 11,
-        "r6plus": 3,
+        "r5plus": 13,
+        "r6plus": 5,
         "r7plus": 3,
+        "r8plus": 0
+      },
+      "Scimitar": {
+        "r5plus": 0,
+        "r6plus": 0,
+        "r7plus": 0,
         "r8plus": 0
       },
       "Scout Trooper": {
         "r5plus": 45,
         "r6plus": 45,
         "r7plus": 45,
-        "r8plus": 0
+        "r8plus": 4
       },
       "Second Sister": {
-        "r5plus": 47,
-        "r6plus": 20,
-        "r7plus": 14,
-        "r8plus": 2
+        "r5plus": 46,
+        "r6plus": 21,
+        "r7plus": 15,
+        "r8plus": 3
       },
       "Seventh Sister": {
-        "r5plus": 47,
-        "r6plus": 30,
-        "r7plus": 27,
+        "r5plus": 46,
+        "r6plus": 31,
+        "r7plus": 28,
         "r8plus": 2
       },
       "Shaak Ti": {
-        "r5plus": 48,
-        "r6plus": 48,
-        "r7plus": 48,
+        "r5plus": 45,
+        "r6plus": 45,
+        "r7plus": 45,
         "r8plus": 4
       },
       "Shin Hati": {
         "r5plus": 42,
-        "r6plus": 39,
-        "r7plus": 37,
+        "r6plus": 38,
+        "r7plus": 36,
         "r8plus": 1
       },
       "Shoretrooper": {
         "r5plus": 20,
-        "r6plus": 5,
-        "r7plus": 4,
-        "r8plus": 0
+        "r6plus": 7,
+        "r7plus": 7,
+        "r8plus": 4
       },
       "Sith Assassin": {
         "r5plus": 35,
@@ -2527,14 +2533,14 @@
       },
       "Sith Empire Trooper": {
         "r5plus": 34,
-        "r6plus": 32,
-        "r7plus": 31,
+        "r6plus": 30,
+        "r7plus": 29,
         "r8plus": 1
       },
       "Sith Eternal Emperor": {
-        "r5plus": 47,
-        "r6plus": 46,
-        "r7plus": 46,
+        "r5plus": 45,
+        "r6plus": 44,
+        "r7plus": 44,
         "r8plus": 18
       },
       "Sith Fighter": {
@@ -2544,51 +2550,51 @@
         "r8plus": 0
       },
       "Sith Marauder": {
-        "r5plus": 49,
-        "r6plus": 49,
-        "r7plus": 49,
+        "r5plus": 47,
+        "r6plus": 47,
+        "r7plus": 47,
         "r8plus": 5
       },
       "Sith Trooper": {
-        "r5plus": 48,
-        "r6plus": 35,
-        "r7plus": 33,
+        "r5plus": 47,
+        "r6plus": 32,
+        "r7plus": 30,
         "r8plus": 4
       },
       "Skiff Guard (Lando Calrissian)": {
-        "r5plus": 45,
-        "r6plus": 11,
-        "r7plus": 7,
-        "r8plus": 0
+        "r5plus": 47,
+        "r6plus": 14,
+        "r7plus": 10,
+        "r8plus": 4
       },
       "SM-33": {
         "r5plus": 17,
-        "r6plus": 12,
+        "r6plus": 13,
         "r7plus": 11,
         "r8plus": 2
       },
       "Snowtrooper": {
-        "r5plus": 17,
-        "r6plus": 7,
-        "r7plus": 2,
-        "r8plus": 1
+        "r5plus": 18,
+        "r6plus": 12,
+        "r7plus": 6,
+        "r8plus": 5
       },
       "Snowtrooper Commander": {
-        "r5plus": 12,
-        "r6plus": 7,
-        "r7plus": 4,
+        "r5plus": 16,
+        "r6plus": 10,
+        "r7plus": 5,
         "r8plus": 4
       },
       "STAP": {
-        "r5plus": 16,
+        "r5plus": 14,
         "r6plus": 4,
         "r7plus": 2,
         "r8plus": 1
       },
       "Starkiller": {
-        "r5plus": 34,
-        "r6plus": 24,
-        "r7plus": 19,
+        "r5plus": 32,
+        "r6plus": 22,
+        "r7plus": 18,
         "r8plus": 9
       },
       "Starkiller (Luke Concept)": {
@@ -2599,45 +2605,39 @@
       },
       "Stormtrooper": {
         "r5plus": 19,
-        "r6plus": 4,
-        "r7plus": 3,
-        "r8plus": 0
+        "r6plus": 8,
+        "r7plus": 7,
+        "r8plus": 4
       },
       "Stormtrooper (Concept)": {
-        "r5plus": 3,
+        "r5plus": 4,
         "r6plus": 1,
         "r7plus": 0,
         "r8plus": 0
       },
       "Stormtrooper Han": {
-        "r5plus": 13,
-        "r6plus": 9,
+        "r5plus": 12,
+        "r6plus": 7,
         "r7plus": 2,
         "r8plus": 0
       },
       "Stormtrooper Luke": {
-        "r5plus": 19,
-        "r6plus": 17,
-        "r7plus": 4,
-        "r8plus": 0
+        "r5plus": 25,
+        "r6plus": 20,
+        "r7plus": 8,
+        "r8plus": 2
       },
       "Sun Fac": {
-        "r5plus": 17,
+        "r5plus": 18,
         "r6plus": 8,
         "r7plus": 3,
         "r8plus": 0
       },
-      "Sun Fac's Geonosian Starfighter": {
-        "r5plus": 0,
-        "r6plus": 0,
-        "r7plus": 0,
-        "r8plus": 0
-      },
       "Supreme Leader Kylo Ren": {
-        "r5plus": 45,
-        "r6plus": 45,
-        "r7plus": 45,
-        "r8plus": 24
+        "r5plus": 44,
+        "r6plus": 44,
+        "r7plus": 44,
+        "r8plus": 23
       },
       "T3-M4": {
         "r5plus": 12,
@@ -2646,9 +2646,9 @@
         "r8plus": 0
       },
       "Talia": {
-        "r5plus": 11,
+        "r5plus": 10,
         "r6plus": 2,
-        "r7plus": 1,
+        "r7plus": 2,
         "r8plus": 0
       },
       "Tarfful": {
@@ -2658,45 +2658,45 @@
         "r8plus": 2
       },
       "Taron Malicos": {
-        "r5plus": 25,
-        "r6plus": 22,
+        "r5plus": 26,
+        "r6plus": 23,
         "r7plus": 17,
         "r8plus": 2
       },
       "Tech": {
-        "r5plus": 43,
-        "r6plus": 0,
+        "r5plus": 41,
+        "r6plus": 1,
         "r7plus": 0,
         "r8plus": 0
       },
       "Teebo": {
-        "r5plus": 5,
-        "r6plus": 5,
-        "r7plus": 5,
+        "r5plus": 6,
+        "r6plus": 6,
+        "r7plus": 6,
         "r8plus": 0
       },
       "Temple Guard": {
         "r5plus": 45,
-        "r6plus": 36,
+        "r6plus": 35,
         "r7plus": 25,
-        "r8plus": 9
+        "r8plus": 8
       },
       "The Armorer": {
-        "r5plus": 16,
+        "r5plus": 17,
         "r6plus": 4,
         "r7plus": 2,
         "r8plus": 0
       },
       "The Mandalorian": {
         "r5plus": 29,
-        "r6plus": 13,
-        "r7plus": 9,
-        "r8plus": 7
+        "r6plus": 15,
+        "r7plus": 11,
+        "r8plus": 9
       },
       "The Mandalorian (Beskar Armor)": {
-        "r5plus": 50,
-        "r6plus": 49,
-        "r7plus": 49,
+        "r5plus": 48,
+        "r6plus": 47,
+        "r7plus": 47,
         "r8plus": 22
       },
       "The Mandalorian and Grogu": {
@@ -2718,9 +2718,9 @@
         "r8plus": 5
       },
       "Third Sister": {
-        "r5plus": 39,
-        "r6plus": 32,
-        "r7plus": 29,
+        "r5plus": 37,
+        "r6plus": 33,
+        "r7plus": 30,
         "r8plus": 9
       },
       "Threepio & Chewie": {
@@ -2748,8 +2748,8 @@
         "r8plus": 0
       },
       "TIE Fighter Pilot": {
-        "r5plus": 48,
-        "r6plus": 3,
+        "r5plus": 47,
+        "r6plus": 2,
         "r7plus": 1,
         "r8plus": 0
       },
@@ -2772,9 +2772,9 @@
         "r8plus": 1
       },
       "Tusken Raider": {
-        "r5plus": 42,
-        "r6plus": 10,
-        "r7plus": 9,
+        "r5plus": 40,
+        "r6plus": 9,
+        "r7plus": 8,
         "r8plus": 0
       },
       "Tusken Shaman": {
@@ -2790,10 +2790,10 @@
         "r8plus": 2
       },
       "Ugnaught": {
-        "r5plus": 14,
-        "r6plus": 5,
-        "r7plus": 3,
-        "r8plus": 3
+        "r5plus": 15,
+        "r6plus": 6,
+        "r7plus": 4,
+        "r8plus": 4
       },
       "Umbaran Starfighter": {
         "r5plus": 0,
@@ -2802,44 +2802,44 @@
         "r8plus": 0
       },
       "URoRRuR'R'R": {
-        "r5plus": 22,
-        "r6plus": 3,
-        "r7plus": 1,
-        "r8plus": 0
+        "r5plus": 24,
+        "r6plus": 7,
+        "r7plus": 5,
+        "r8plus": 4
       },
       "Vandor Chewbacca": {
-        "r5plus": 15,
+        "r5plus": 14,
         "r6plus": 6,
         "r7plus": 2,
         "r8plus": 1
       },
       "Vane": {
         "r5plus": 35,
-        "r6plus": 32,
-        "r7plus": 27,
+        "r6plus": 30,
+        "r7plus": 26,
         "r8plus": 2
       },
       "Vel Sartha": {
-        "r5plus": 12,
+        "r5plus": 13,
         "r6plus": 11,
-        "r7plus": 1,
+        "r7plus": 4,
         "r8plus": 0
       },
       "Veteran Smuggler Chewbacca": {
-        "r5plus": 34,
-        "r6plus": 27,
+        "r5plus": 33,
+        "r6plus": 26,
         "r7plus": 24,
         "r8plus": 2
       },
       "Veteran Smuggler Han Solo": {
         "r5plus": 19,
-        "r6plus": 8,
+        "r6plus": 7,
         "r7plus": 0,
         "r8plus": 0
       },
       "Visas Marr": {
-        "r5plus": 20,
-        "r6plus": 8,
+        "r5plus": 21,
+        "r6plus": 9,
         "r7plus": 4,
         "r8plus": 0
       },
@@ -2852,90 +2852,90 @@
       "Wampa": {
         "r5plus": 30,
         "r6plus": 14,
-        "r7plus": 9,
+        "r7plus": 10,
         "r8plus": 1
       },
       "Wat Tambor": {
-        "r5plus": 48,
-        "r6plus": 47,
-        "r7plus": 47,
-        "r8plus": 3
+        "r5plus": 46,
+        "r6plus": 44,
+        "r7plus": 44,
+        "r8plus": 2
       },
       "Wedge Antilles": {
-        "r5plus": 9,
-        "r6plus": 3,
+        "r5plus": 10,
+        "r6plus": 4,
         "r7plus": 2,
         "r8plus": 1
       },
       "Wicket": {
-        "r5plus": 8,
-        "r6plus": 6,
-        "r7plus": 4,
+        "r5plus": 9,
+        "r6plus": 7,
+        "r7plus": 5,
         "r8plus": 1
       },
       "Wrecker": {
-        "r5plus": 43,
-        "r6plus": 2,
+        "r5plus": 41,
+        "r6plus": 3,
         "r7plus": 1,
         "r8plus": 0
       },
       "Wrecker (Mercenary)": {
-        "r5plus": 22,
-        "r6plus": 8,
+        "r5plus": 20,
+        "r6plus": 7,
         "r7plus": 7,
         "r8plus": 0
       },
       "Yoda (Dark Side Vision)": {
-        "r5plus": 3,
+        "r5plus": 5,
         "r6plus": 1,
         "r7plus": 0,
         "r8plus": 0
       },
       "Yoda & Chewie": {
         "r5plus": 17,
-        "r6plus": 16,
-        "r7plus": 4,
+        "r6plus": 17,
+        "r7plus": 5,
         "r8plus": 0
       },
       "Young Han Solo": {
-        "r5plus": 21,
-        "r6plus": 10,
-        "r7plus": 5,
+        "r5plus": 20,
+        "r6plus": 9,
+        "r7plus": 4,
         "r8plus": 1
       },
       "Young Lando Calrissian": {
-        "r5plus": 22,
+        "r5plus": 21,
         "r6plus": 16,
         "r7plus": 4,
         "r8plus": 0
       },
       "Zaalbar": {
-        "r5plus": 13,
+        "r5plus": 14,
         "r6plus": 9,
         "r7plus": 4,
         "r8plus": 3
       },
       "Zam Wesell": {
-        "r5plus": 41,
-        "r6plus": 38,
-        "r7plus": 38,
+        "r5plus": 39,
+        "r6plus": 36,
+        "r7plus": 36,
         "r8plus": 0
       },
       "Zeb Orrelios (New Republic Pilot)": {
-        "r5plus": 15,
-        "r6plus": 14,
-        "r7plus": 6,
+        "r5plus": 19,
+        "r6plus": 15,
+        "r7plus": 7,
         "r8plus": 0
       },
       "Zorii Bliss": {
-        "r5plus": 15,
-        "r6plus": 5,
+        "r5plus": 16,
+        "r6plus": 6,
         "r7plus": 3,
         "r8plus": 0
       },
       "Zuckuss": {
-        "r5plus": 19,
-        "r6plus": 3,
+        "r5plus": 20,
+        "r6plus": 5,
         "r7plus": 3,
         "r8plus": 0
       }

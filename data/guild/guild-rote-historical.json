@@ -1,7 +1,7 @@
 {
   "historicalResults": [
     {
-      "date": "23/11/2026",
+      "date": "07/12/2026",
       "status": "planned",
       "pg": "633M",
       "stars": "",
@@ -15,7 +15,7 @@
       "corellia": "x/x/18"
     },{
       "date": "23/11/2026",
-      "status": "comlpeted",
+      "status": "completed",
       "pg": "621M",
       "stars": "35",
       "noDesplegados": "-(125)/72/74/67/76/83",
